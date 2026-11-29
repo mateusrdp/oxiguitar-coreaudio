@@ -6,6 +6,16 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-29
+
+### Changed
+
+- **Plugin interface 2.0** (mateusrdp/oxiguitar#346): the manifest asks for `"2.0"` and the SDK is at the tag `v0.24.0`, oxiguitar-audio-cpal at `v0.3.0` (the same SDK). Interface 2.0 is 1.16 without the plugin UI OxiGuitar drew itself; nothing else changes for this plugin. It needs OxiGuitar 0.24 or later, which no longer loads plugins built for interface 1.
+
+### Changed
+
+- **The SDK is at OxiGuitar v0.23.0 and oxiguitar-audio-cpal at v0.2.1**, both by tag in place of a commit. The README and the manual say the plugin needs OxiGuitar 0.23 or later, which reads plugin files as archives; they said 0.11.
+
 ## [0.2.0] - 2026-11-25
 
 ### Changed
