@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Mateus Rocha de Paula and the OxiGuitar contributors
 
-//! OxiGuitar's audio-device plugin for Core Audio (plugin interface 1.3): the
+//! OxiGuitar's audio-device plugin for Core Audio: the
 //! service `audio-device` `coreaudio`, through cpal's Core Audio host
 //! (`oxiguitar-audio-cpal`). Built only for macos; elsewhere the crate is
 //! a plugin whose service is never available, so the workspace builds on

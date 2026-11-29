@@ -21,26 +21,24 @@ crate-type = ["lib"]
 oxp = []
 
 [dependencies]
-# The SDK, from OxiGuitar's repository at the tag of the release this is
-# built for: v0.11.0 has interface 1.4, frozen. Nothing of OxiGuitar's is on
-# crates.io.
-# Now at v0.23.0 (plugin interface 1.16; plugin files are tar archives,
-# mateusrdp/oxiguitar#347), as oxiguitar-audio-cpal v0.2.1 is: both must
-# name the SDK the same way.
-oxiguitar-plugin = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.24.0" }
+# The SDK, from OxiGuitar's repository at a commit of mateusrdp/oxiguitar#358
+# (plugin interface 3.0) until OxiGuitar 0.25.0 tags it, as
+# oxiguitar-audio-cpal's branch for 3.0 is: both must name the SDK the same
+# way. Nothing of OxiGuitar's is on crates.io.
+oxiguitar-plugin = { git = "https://github.com/mateusrdp/oxiguitar", rev = "c4ad46ab5e82e9b9dc68240e9508b6faeea29699" }
 
 [target.'cfg(target_os = "macos")'.dependencies]
 # The code the audio outputs share: a stream on one of cpal's hosts, calling
 # the core from the device's callback. Its own repository since OxiGuitar
-# 0.21.6; it uses the SDK at the same tag as this plugin (its `Service` must
-# be this plugin's type), so move the two tags together.
-oxiguitar-audio-cpal = { git = "https://github.com/mateusrdp/oxiguitar-audio-cpal", tag = "v0.3.0" }
+# 0.21.6; it uses the SDK at the same commit or tag as this plugin (its
+# `Service` must be this plugin's type), so move the two together.
+oxiguitar-audio-cpal = { git = "https://github.com/mateusrdp/oxiguitar-audio-cpal", rev = "8f1c162c43cb7a27541f0f28616a019874d1adef" }
 cpal = { version = "0.18.2", default-features = false }
 
 [dev-dependencies]
 # The contract suite (tests/contract.rs) builds the .oxp file and checks it
 # through OxiGuitar's own plugin host.
-oxiguitar-plugin-test = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.24.0" }
+oxiguitar-plugin-test = { git = "https://github.com/mateusrdp/oxiguitar", rev = "c4ad46ab5e82e9b9dc68240e9508b6faeea29699" }
 
 # Plugins deny `unsafe` rather than forbid it: `export_plugin!` allows it on
 # the two attributes it generates, and nowhere else.
