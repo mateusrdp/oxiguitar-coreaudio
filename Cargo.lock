@@ -874,8 +874,8 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-audio-cpal"
-version = "0.3.0"
-source = "git+https://github.com/mateusrdp/oxiguitar-audio-cpal?rev=8f1c162c43cb7a27541f0f28616a019874d1adef#8f1c162c43cb7a27541f0f28616a019874d1adef"
+version = "0.4.1"
+source = "git+https://github.com/mateusrdp/oxiguitar-audio-cpal?tag=v0.4.1#8e65058f80e49dd89e25c799479e173584a73720"
 dependencies = [
  "cpal",
  "oxiguitar-plugin",
@@ -883,8 +883,8 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-host"
-version = "0.24.0"
-source = "git+https://github.com/mateusrdp/oxiguitar?rev=c4ad46ab5e82e9b9dc68240e9508b6faeea29699#c4ad46ab5e82e9b9dc68240e9508b6faeea29699"
+version = "0.25.0"
+source = "git+https://github.com/mateusrdp/oxiguitar?tag=v0.25.0#653b26055607286ccf4556fc081cb230187c85d2"
 dependencies = [
  "libc",
  "libloading",
@@ -897,7 +897,7 @@ dependencies = [
 [[package]]
 name = "oxiguitar-plugin"
 version = "3.0.0"
-source = "git+https://github.com/mateusrdp/oxiguitar?rev=c4ad46ab5e82e9b9dc68240e9508b6faeea29699#c4ad46ab5e82e9b9dc68240e9508b6faeea29699"
+source = "git+https://github.com/mateusrdp/oxiguitar?tag=v0.25.0#653b26055607286ccf4556fc081cb230187c85d2"
 dependencies = [
  "oxiguitar-plugin-api",
  "serde_json",
@@ -906,7 +906,7 @@ dependencies = [
 [[package]]
 name = "oxiguitar-plugin-api"
 version = "3.0.0"
-source = "git+https://github.com/mateusrdp/oxiguitar?rev=c4ad46ab5e82e9b9dc68240e9508b6faeea29699#c4ad46ab5e82e9b9dc68240e9508b6faeea29699"
+source = "git+https://github.com/mateusrdp/oxiguitar?tag=v0.25.0#653b26055607286ccf4556fc081cb230187c85d2"
 dependencies = [
  "miniz_oxide",
  "postcard",
@@ -917,7 +917,7 @@ dependencies = [
 [[package]]
 name = "oxiguitar-plugin-test"
 version = "3.0.0"
-source = "git+https://github.com/mateusrdp/oxiguitar?rev=c4ad46ab5e82e9b9dc68240e9508b6faeea29699#c4ad46ab5e82e9b9dc68240e9508b6faeea29699"
+source = "git+https://github.com/mateusrdp/oxiguitar?tag=v0.25.0#653b26055607286ccf4556fc081cb230187c85d2"
 dependencies = [
  "i-slint-compiler",
  "libc",
