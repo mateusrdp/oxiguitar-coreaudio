@@ -24,20 +24,20 @@ oxp = []
 # The SDK, from OxiGuitar's repository at v0.25.0 (plugin interface 3.0,
 # mateusrdp/oxiguitar#358), as oxiguitar-audio-cpal v0.4.1 names it: both
 # must name the SDK the same way. Nothing of OxiGuitar's is on crates.io.
-oxiguitar-plugin = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.25.0" }
+oxiguitar-plugin = { git = "https://github.com/mateusrdp/oxiguitar", rev = "ff9d032ad3c8feba775886045bb52ebd3fa8f3ed" }
 
 [target.'cfg(target_os = "macos")'.dependencies]
 # The code the audio outputs share: a stream on one of cpal's hosts, calling
 # the core from the device's callback. Its own repository since OxiGuitar
 # 0.21.6; it uses the SDK at the same commit or tag as this plugin (its
 # `Service` must be this plugin's type), so move the two together.
-oxiguitar-audio-cpal = { git = "https://github.com/mateusrdp/oxiguitar-audio-cpal", tag = "v0.4.1" }
+oxiguitar-audio-cpal = { git = "https://github.com/mateusrdp/oxiguitar-audio-cpal", rev = "2c647653a3f1b819893ca52903aa904ff4c3bf85" }
 cpal = { version = "0.18.2", default-features = false }
 
 [dev-dependencies]
 # The contract suite (tests/contract.rs) builds the .oxp file and checks it
 # through OxiGuitar's own plugin host.
-oxiguitar-plugin-test = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.25.0" }
+oxiguitar-plugin-test = { git = "https://github.com/mateusrdp/oxiguitar", rev = "ff9d032ad3c8feba775886045bb52ebd3fa8f3ed" }
 
 # Plugins deny `unsafe` rather than forbid it: `export_plugin!` allows it on
 # the two attributes it generates, and nowhere else.

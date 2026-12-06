@@ -875,7 +875,7 @@ dependencies = [
 [[package]]
 name = "oxiguitar-audio-cpal"
 version = "0.4.1"
-source = "git+https://github.com/mateusrdp/oxiguitar-audio-cpal?tag=v0.4.1#8e65058f80e49dd89e25c799479e173584a73720"
+source = "git+https://github.com/mateusrdp/oxiguitar-audio-cpal?rev=2c647653a3f1b819893ca52903aa904ff4c3bf85#2c647653a3f1b819893ca52903aa904ff4c3bf85"
 dependencies = [
  "cpal",
  "oxiguitar-plugin",
@@ -883,8 +883,8 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-host"
-version = "0.25.0"
-source = "git+https://github.com/mateusrdp/oxiguitar?tag=v0.25.0#653b26055607286ccf4556fc081cb230187c85d2"
+version = "0.28.0"
+source = "git+https://github.com/mateusrdp/oxiguitar?rev=ff9d032ad3c8feba775886045bb52ebd3fa8f3ed#ff9d032ad3c8feba775886045bb52ebd3fa8f3ed"
 dependencies = [
  "libc",
  "libloading",
@@ -896,8 +896,8 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-plugin"
-version = "3.0.0"
-source = "git+https://github.com/mateusrdp/oxiguitar?tag=v0.25.0#653b26055607286ccf4556fc081cb230187c85d2"
+version = "3.3.0"
+source = "git+https://github.com/mateusrdp/oxiguitar?rev=ff9d032ad3c8feba775886045bb52ebd3fa8f3ed#ff9d032ad3c8feba775886045bb52ebd3fa8f3ed"
 dependencies = [
  "oxiguitar-plugin-api",
  "serde_json",
@@ -905,8 +905,8 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-plugin-api"
-version = "3.0.0"
-source = "git+https://github.com/mateusrdp/oxiguitar?tag=v0.25.0#653b26055607286ccf4556fc081cb230187c85d2"
+version = "3.3.0"
+source = "git+https://github.com/mateusrdp/oxiguitar?rev=ff9d032ad3c8feba775886045bb52ebd3fa8f3ed#ff9d032ad3c8feba775886045bb52ebd3fa8f3ed"
 dependencies = [
  "miniz_oxide",
  "postcard",
@@ -916,8 +916,8 @@ dependencies = [
 
 [[package]]
 name = "oxiguitar-plugin-test"
-version = "3.0.0"
-source = "git+https://github.com/mateusrdp/oxiguitar?tag=v0.25.0#653b26055607286ccf4556fc081cb230187c85d2"
+version = "3.3.0"
+source = "git+https://github.com/mateusrdp/oxiguitar?rev=ff9d032ad3c8feba775886045bb52ebd3fa8f3ed#ff9d032ad3c8feba775886045bb52ebd3fa8f3ed"
 dependencies = [
  "i-slint-compiler",
  "libc",
