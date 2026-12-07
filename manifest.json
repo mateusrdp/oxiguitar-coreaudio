@@ -2,7 +2,7 @@
   "interface": "3.0",
   "id": "oxiguitar.audio-coreaudio",
   "name": "Core Audio audio",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Plays OxiGuitar's sound through Core Audio, macOS's sound system.",
   "authors": [
     "The OxiGuitar contributors"
