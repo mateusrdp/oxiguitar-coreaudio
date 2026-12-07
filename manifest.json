@@ -2,13 +2,14 @@
   "interface": "3.0",
   "id": "oxiguitar.audio-coreaudio",
   "name": "Core Audio audio",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Plays OxiGuitar's sound through Core Audio, macOS's sound system.",
   "authors": [
     "The OxiGuitar contributors"
   ],
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/mateusrdp/oxiguitar-coreaudio",
+  "manual": "https://mateusrdp.github.io/oxiguitar-coreaudio/",
   "conditions": {
     "os": [
       "macos"
