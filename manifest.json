@@ -9,6 +9,7 @@
   ],
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/mateusrdp/oxiguitar-coreaudio",
+  "manual": "https://mateusrdp.github.io/oxiguitar-coreaudio/",
   "conditions": {
     "os": [
       "macos"
