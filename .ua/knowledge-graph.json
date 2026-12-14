@@ -3,18 +3,18 @@
   "project": {
     "name": "oxiguitar-coreaudio",
     "languages": [
-      "rust",
-      "yaml",
+      "json",
       "markdown",
-      "toml",
-      "shell",
       "python",
-      "json"
+      "rust",
+      "shell",
+      "toml",
+      "yaml"
     ],
     "frameworks": [],
     "description": "OxiGuitar's Core Audio output plugin: it plays OxiGuitar's sound through Core Audio, the sound system of macOS. A thin layer over cpal's Core Audio host, through the shared oxiguitar-audio-cpal: it offers the audio-device service coreaudio, probes whether there is an output and why not when there isn't, lists the system's output devices, and hands the finished sound to the sound card in small batches, always on time. macOS only (one universal file for Apple silicon and Intel); it uploads and downloads nothing.",
-    "analyzedAt": "2026-12-12T12:00:20.000Z",
-    "gitCommitHash": "714a584fdfda602061e9079fba33a9dd0440bc9c"
+    "analyzedAt": "2026-12-14T13:03:38.463Z",
+    "gitCommitHash": "cbc5d809a5d411066fa8db540f1ae4252e548750"
   },
   "nodes": [
     {
@@ -136,18 +136,6 @@
         "config",
         "rustfmt",
         "formatting"
-      ],
-      "complexity": "simple"
-    },
-    {
-      "id": "document:CHANGELOG.md",
-      "name": "CHANGELOG.md",
-      "type": "document",
-      "filePath": "CHANGELOG.md",
-      "summary": "The repository's history, Keep a Changelog format, versions by Semantic Versioning. [Unreleased]: serde_json 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650 (a JSON value from untrusted input could overflow the stack; a RawValue read from a map skipped validation). 0.4.1 (2026-12-07): the manifest names the manual (its new manual key, where OxiGuitar's AI assistant reads how to use the plugin, mateusrdp/oxiguitar-ai#29), the SDK at its tag v0.29.0 (plugin interface 3.3) and oxiguitar-audio-cpal at v0.4.2, both naming the same SDK; the plugin still asks for interface 3.0. 0.4.0: plugin interface 3.0, SDK v0.25.0, audio layer v0.4.1. 0.3.0: plugin interface 2.0 with the SDK at v0.24.0 and the audio layer at v0.3.0, then the SDK by tag at OxiGuitar v0.23.0 and the audio layer at v0.2.1. 0.2.0: the plugin file becomes a tar archive, every test with one command (scripts/test-all.py), the knowledge graph analysis (.ua/knowledge-graph.json), the manual's explanation pages, CI outlives a slow Ubuntu mirror (scripts/apt-install.sh), and the shared audio layer moves to its own repository. 0.1.0: first release in a repository of its own (mateusrdp/oxiguitar#165), with build-oxp.sh and the contract test.",
-      "tags": [
-        "documentation",
-        "changelog"
       ],
       "complexity": "simple"
     },
@@ -894,6 +882,18 @@
         "documentation"
       ],
       "complexity": "complex"
+    },
+    {
+      "id": "document:CHANGELOG.md",
+      "name": "CHANGELOG.md",
+      "type": "document",
+      "filePath": "CHANGELOG.md",
+      "summary": "The repository's history, Keep a Changelog format, versions by Semantic Versioning. [Unreleased]: serde_json 1.0.157 for RUSTSEC-2026-0649 and RUSTSEC-2026-0650 (a JSON value from untrusted input could overflow the stack; a RawValue read from a map skipped validation), and serde 1.0.230 because serde 1.0.229 (with serde_core and serde_derive) was yanked from crates.io. 0.4.1 (2026-12-07): the manifest names the manual (its new manual key, where OxiGuitar's AI assistant reads how to use the plugin, mateusrdp/oxiguitar-ai#29), the SDK at its tag v0.29.0 (plugin interface 3.3) and oxiguitar-audio-cpal at v0.4.2, both naming the same SDK; the plugin still asks for interface 3.0. 0.4.0: plugin interface 3.0, SDK v0.25.0, audio layer v0.4.1. 0.3.0: plugin interface 2.0 with the SDK at v0.24.0 and the audio layer at v0.3.0, then the SDK by tag at OxiGuitar v0.23.0 and the audio layer at v0.2.1. 0.2.0: the plugin file becomes a tar archive, every test with one command (scripts/test-all.py), the knowledge graph analysis (.ua/knowledge-graph.json), the manual's explanation pages, CI outlives a slow Ubuntu mirror (scripts/apt-install.sh), and the shared audio layer moves to its own repository. 0.1.0: first release in a repository of its own (mateusrdp/oxiguitar#165), with build-oxp.sh and the contract test.",
+      "tags": [
+        "documentation",
+        "changelog"
+      ],
+      "complexity": "simple"
     }
   ],
   "edges": [
@@ -965,21 +965,21 @@
       "target": "config:Cargo.toml",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:CLAUDE.md",
       "target": "document:README.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:CLAUDE.md",
       "target": "pipeline:.github/workflows/ci.yml",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:CONTRIBUTING.md",
@@ -993,7 +993,7 @@
       "target": "document:CONTRIBUTING.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:README.md",
@@ -1014,70 +1014,70 @@
       "target": "document:docs/manual/src/use-cases.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/README.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/credits.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/features.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/how-it-works.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/install.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/requirements.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/testing.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/SUMMARY.md",
       "target": "document:docs/manual/src/use-cases.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/features.md",
       "target": "document:docs/manual/src/testing.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/features.md",
@@ -1098,14 +1098,14 @@
       "target": "document:docs/manual/src/features.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/how-it-works.md",
       "target": "document:docs/manual/src/testing.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/how-it-works.md",
@@ -1119,7 +1119,7 @@
       "target": "document:docs/manual/src/features.md",
       "type": "references",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "document:docs/manual/src/testing.md",
@@ -1143,207 +1143,200 @@
       "weight": 0.6
     },
     {
-      "source": "document:.github/pull_request_template.md",
-      "target": "document:CHANGELOG.md",
-      "type": "references",
-      "direction": "forward",
-      "weight": 1.0
-    },
-    {
       "source": "file:scripts/apt-install.sh",
       "target": "function:scripts/apt-install.sh:rotate_mirrors",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/apt-install.sh",
       "target": "function:scripts/apt-install.sh:watched_apt",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "class:scripts/test-all.py:Cargo",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "class:scripts/test-all.py:Out",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:build_plugin_files",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:cache_dir",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:cargo_with_progress",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:check_features",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:corpus_through_core",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:describe_corpus",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:env_info",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:fetch_readers",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:info_text",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:latest_core_tag",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:main",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:pack_plugin",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:parse_features",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:plugin_names",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:prepare_core",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:run_capture",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:run_contract",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:run_setup",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:run_stage",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:stream",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:tail",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:this_os",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:scripts/test-all.py",
       "target": "function:scripts/test-all.py:write_summary",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:src/lib.rs",
       "target": "class:src/lib.rs:Audio",
       "type": "contains",
       "direction": "forward",
-      "weight": 1.0
+      "weight": 1
     },
     {
       "source": "file:src/lib.rs",
@@ -1358,6 +1351,13 @@
       "type": "tested_by",
       "direction": "forward",
       "weight": 0.5
+    },
+    {
+      "source": "document:.github/pull_request_template.md",
+      "target": "document:CHANGELOG.md",
+      "type": "references",
+      "direction": "forward",
+      "weight": 1
     }
   ],
   "layers": [
