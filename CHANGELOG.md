@@ -6,6 +6,10 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- The manifest asks for plugin interface 3.3 (from 3.0); the README and the manual's Requirements say OxiGuitar 0.29 or later, and the Cargo.toml comment no longer names old tags.
+
 ### Security
 
 - **serde_json 1.0.157** (RUSTSEC-2026-0649, RUSTSEC-2026-0650): a JSON value from untrusted input could overflow the stack, and a `RawValue` read from a map skipped validation.
