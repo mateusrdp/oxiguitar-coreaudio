@@ -21,9 +21,9 @@ crate-type = ["lib"]
 oxp = []
 
 [dependencies]
-# The SDK, from OxiGuitar's repository at v0.29.0 (plugin interface 3.3),
-# as oxiguitar-audio-cpal v0.4.2 names it: both
-# must name the SDK the same way. Nothing of OxiGuitar's is on crates.io.
+# The SDK, from OxiGuitar's repository at the same tag as
+# oxiguitar-audio-cpal's: both must name the SDK the same way, so they move
+# together. Nothing of OxiGuitar's is on crates.io.
 oxiguitar-plugin = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.0" }
 
 [target.'cfg(target_os = "macos")'.dependencies]
