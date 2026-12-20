@@ -6,6 +6,8 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-20
+
 ### Changed
 
 - The SDK moves to OxiGuitar v0.29.3 and oxiguitar-audio-cpal to v0.4.3, which is built on the same SDK (the two must name it the same way).
