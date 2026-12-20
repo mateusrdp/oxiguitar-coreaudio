@@ -24,20 +24,23 @@ oxp = []
 # The SDK, from OxiGuitar's repository at the same tag as
 # oxiguitar-audio-cpal's: both must name the SDK the same way, so they move
 # together. Nothing of OxiGuitar's is on crates.io.
-oxiguitar-plugin = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.0" }
+oxiguitar-plugin = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.3" }
 
 [target.'cfg(target_os = "macos")'.dependencies]
 # The code the audio outputs share: a stream on one of cpal's hosts, calling
 # the core from the device's callback. Its own repository since OxiGuitar
 # 0.21.6; it uses the SDK at the same tag as this plugin (its
 # `Service` must be this plugin's type), so move the two together.
-oxiguitar-audio-cpal = { git = "https://github.com/mateusrdp/oxiguitar-audio-cpal", tag = "v0.4.2" }
+oxiguitar-audio-cpal = { git = "https://github.com/mateusrdp/oxiguitar-audio-cpal", tag = "v0.4.3" }
+# Cargo.lock holds jni (cpal's, on Android) at 0.22.4: 0.22.5 takes
+# windows-link 0.100, a second copy. A plain `cargo update` undoes it:
+# `cargo update -p jni --precise 0.22.4`, until the rest of the tree moves.
 cpal = { version = "0.18.2", default-features = false }
 
 [dev-dependencies]
 # The contract suite (tests/contract.rs) builds the .oxp file and checks it
 # through OxiGuitar's own plugin host.
-oxiguitar-plugin-test = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.0" }
+oxiguitar-plugin-test = { git = "https://github.com/mateusrdp/oxiguitar", tag = "v0.29.3" }
 
 # Plugins deny `unsafe` rather than forbid it: `export_plugin!` allows it on
 # the two attributes it generates, and nowhere else.
