@@ -8,6 +8,8 @@ follows [Semantic Versioning](https://semver.org/).
 
 ### Changed
 
+- The SDK moves to OxiGuitar v0.29.3 and oxiguitar-audio-cpal to v0.4.3, which is built on the same SDK (the two must name it the same way).
+
 - The manifest asks for plugin interface 3.3 (from 3.0); the README and the manual's Requirements say OxiGuitar 0.29 or later, and the Cargo.toml comment no longer names old tags.
 
 ### Security
