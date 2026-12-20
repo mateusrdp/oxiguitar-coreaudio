@@ -6,6 +6,19 @@ follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-20
+
+### Changed
+
+- The SDK moves to OxiGuitar v0.29.3 and oxiguitar-audio-cpal to v0.4.3, which is built on the same SDK (the two must name it the same way).
+
+- The manifest asks for plugin interface 3.3 (from 3.0); the README and the manual's Requirements say OxiGuitar 0.29 or later, and the Cargo.toml comment no longer names old tags.
+
+### Security
+
+- **serde_json 1.0.157** (RUSTSEC-2026-0649, RUSTSEC-2026-0650): a JSON value from untrusted input could overflow the stack, and a `RawValue` read from a map skipped validation.
+- **serde 1.0.230**: the version we used (serde 1.0.229, with serde_core and serde_derive) was yanked from crates.io.
+
 ## [0.4.1] - 2026-12-07
 
 ### Added

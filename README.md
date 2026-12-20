@@ -15,7 +15,7 @@ The manual is at <https://mateusrdp.github.io/oxiguitar-coreaudio/>. Its source 
 
 ## Install
 
-Every [release](https://github.com/mateusrdp/oxiguitar-coreaudio/releases) holds a universal zip, a `.pkg` that installs for you alone (no password), and a `SHA256SUMS` file. The [manual's install page](https://mateusrdp.github.io/oxiguitar-coreaudio/install.html) says which one to use and how to keep it updated. The plugin needs OxiGuitar 0.25 or later (the plugin asks for interface 3.0).
+Every [release](https://github.com/mateusrdp/oxiguitar-coreaudio/releases) holds a universal zip, a `.pkg` that installs for you alone (no password), and a `SHA256SUMS` file. The [manual's install page](https://mateusrdp.github.io/oxiguitar-coreaudio/install.html) says which one to use and how to keep it updated. The plugin needs OxiGuitar 0.29 or later (plugin interface 3.3).
 
 ## Build and test
 
