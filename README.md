@@ -17,6 +17,8 @@ The manual is at <https://mateusrdp.github.io/oxiguitar-coreaudio/>. Its source 
 
 Every [release](https://github.com/mateusrdp/oxiguitar-coreaudio/releases) holds a universal zip, a `.pkg` that installs for you alone (no password), and a `SHA256SUMS` file. The [manual's install page](https://mateusrdp.github.io/oxiguitar-coreaudio/install.html) says which one to use and how to keep it updated. The plugin needs OxiGuitar 1.0 or later.
 
+On macOS, Homebrew installs it too, from [our tap](https://github.com/mateusrdp/homebrew-oxiguitar): `brew install --cask oxiguitar-coreaudio`; `oxiguitar` brings it by itself.
+
 ## Build and test
 
 Rust 1.99 or later from [rustup](https://rustup.rs). The plugin SDK and the shared audio layer, [oxiguitar-audio-cpal](https://github.com/mateusrdp/oxiguitar-audio-cpal), come from their repositories by git tag (`v1.0.0` both; plugin interface 3.3); nothing of OxiGuitar's is on crates.io. The SDK tag must be the one oxiguitar-audio-cpal itself uses, so the two tags and cpal's version move together, the audio layer first. After moving any of them, run `cargo update -p oxiguitar-audio-cpal -p cpal` and commit `Cargo.lock`. `deny.toml` allows both git sources. What a repository that depends on the audio layer must do is on its [How to use it](https://mateusrdp.github.io/oxiguitar-audio-cpal/use-cases.html) page.
